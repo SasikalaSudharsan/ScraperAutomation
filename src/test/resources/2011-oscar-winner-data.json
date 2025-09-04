@@ -1,0 +1,106 @@
+[ {
+  "isWinner" : true,
+  "year" : "2011",
+  "filmTitle" : "The Artist",
+  "awards" : "5",
+  "nominations" : "10",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Hugo",
+  "awards" : "5",
+  "nominations" : "11",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Iron Lady",
+  "awards" : "2",
+  "nominations" : "2",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Descendants",
+  "awards" : "1",
+  "nominations" : "5",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Girl with the Dragon Tattoo",
+  "awards" : "1",
+  "nominations" : "5",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Midnight in Paris",
+  "awards" : "1",
+  "nominations" : "4",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Help",
+  "awards" : "1",
+  "nominations" : "4",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "A Separation",
+  "awards" : "1",
+  "nominations" : "2",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Fantastic Flying Books of Mr. Morris Lessmore",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Shore",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975851
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Undefeated",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975852
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "The Muppets",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975852
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Saving Face",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975852
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Beginners",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975852
+}, {
+  "isWinner" : false,
+  "year" : "2011",
+  "filmTitle" : "Rango",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975852
+} ]

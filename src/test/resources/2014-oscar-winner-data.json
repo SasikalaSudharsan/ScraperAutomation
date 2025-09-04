@@ -1,0 +1,113 @@
+[ {
+  "isWinner" : true,
+  "year" : "2014",
+  "filmTitle" : "Birdman",
+  "awards" : "4",
+  "nominations" : "9",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "The Grand Budapest Hotel",
+  "awards" : "4",
+  "nominations" : "9",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Whiplash",
+  "awards" : "3",
+  "nominations" : "5",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "The Imitation Game",
+  "awards" : "1",
+  "nominations" : "8",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "American Sniper",
+  "awards" : "1",
+  "nominations" : "6",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Boyhood",
+  "awards" : "1",
+  "nominations" : "6",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Interstellar",
+  "awards" : "1",
+  "nominations" : "5",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "The Theory of Everything",
+  "awards" : "1",
+  "nominations" : "5",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Ida",
+  "awards" : "1",
+  "nominations" : "2",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Selma",
+  "awards" : "1",
+  "nominations" : "2",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Citizenfour",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Big Hero 6",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Crisis Hotline: Veterans Press 1",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "The Phone Call",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Still Alice",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+}, {
+  "isWinner" : false,
+  "year" : "2014",
+  "filmTitle" : "Feast",
+  "awards" : "1",
+  "nominations" : "1",
+  "epochTime" : 1756975844
+} ]

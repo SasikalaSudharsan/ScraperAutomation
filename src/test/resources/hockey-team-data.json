@@ -1,0 +1,196 @@
+[ {
+  "teamName" : "Buffalo Sabres",
+  "year" : 1990,
+  "winsPercentage" : 0.388,
+  "epochTime" : 1756975819
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1990,
+  "winsPercentage" : 0.388,
+  "epochTime" : 1756975819
+}, {
+  "teamName" : "Minnesota North Stars",
+  "year" : 1990,
+  "winsPercentage" : 0.338,
+  "epochTime" : 1756975819
+}, {
+  "teamName" : "New York Islanders",
+  "year" : 1990,
+  "winsPercentage" : 0.312,
+  "epochTime" : 1756975819
+}, {
+  "teamName" : "Quebec Nordiques",
+  "year" : 1990,
+  "winsPercentage" : 0.2,
+  "epochTime" : 1756975819
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "year" : 1990,
+  "winsPercentage" : 0.287,
+  "epochTime" : 1756975820
+}, {
+  "teamName" : "Vancouver Canucks",
+  "year" : 1990,
+  "winsPercentage" : 0.35,
+  "epochTime" : 1756975820
+}, {
+  "teamName" : "Winnipeg Jets",
+  "year" : 1990,
+  "winsPercentage" : 0.325,
+  "epochTime" : 1756975820
+}, {
+  "teamName" : "Buffalo Sabres",
+  "year" : 1991,
+  "winsPercentage" : 0.388,
+  "epochTime" : 1756975820
+}, {
+  "teamName" : "Calgary Flames",
+  "year" : 1991,
+  "winsPercentage" : 0.388,
+  "epochTime" : 1756975820
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1991,
+  "winsPercentage" : 0.325,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "Quebec Nordiques",
+  "year" : 1991,
+  "winsPercentage" : 0.25,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1991,
+  "winsPercentage" : 0.212,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "year" : 1991,
+  "winsPercentage" : 0.375,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "Edmonton Oilers",
+  "year" : 1992,
+  "winsPercentage" : 0.31,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1992,
+  "winsPercentage" : 0.31,
+  "epochTime" : 1756975825
+}, {
+  "teamName" : "Ottawa Senators",
+  "year" : 1992,
+  "winsPercentage" : 0.119,
+  "epochTime" : 1756975830
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1992,
+  "winsPercentage" : 0.131,
+  "epochTime" : 1756975831
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "year" : 1992,
+  "winsPercentage" : 0.274,
+  "epochTime" : 1756975831
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "year" : 1993,
+  "winsPercentage" : 0.393,
+  "epochTime" : 1756975831
+}, {
+  "teamName" : "Edmonton Oilers",
+  "year" : 1993,
+  "winsPercentage" : 0.298,
+  "epochTime" : 1756975831
+}, {
+  "teamName" : "Florida Panthers",
+  "year" : 1993,
+  "winsPercentage" : 0.393,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1993,
+  "winsPercentage" : 0.321,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Los Angeles Kings",
+  "year" : 1993,
+  "winsPercentage" : 0.321,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Ottawa Senators",
+  "year" : 1993,
+  "winsPercentage" : 0.167,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1993,
+  "winsPercentage" : 0.393,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "year" : 1993,
+  "winsPercentage" : 0.357,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Winnipeg Jets",
+  "year" : 1993,
+  "winsPercentage" : 0.286,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "year" : 1994,
+  "winsPercentage" : 0.333,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Dallas Stars",
+  "year" : 1994,
+  "winsPercentage" : 0.354,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Florida Panthers",
+  "year" : 1993,
+  "winsPercentage" : 0.393,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1993,
+  "winsPercentage" : 0.321,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Los Angeles Kings",
+  "year" : 1993,
+  "winsPercentage" : 0.321,
+  "epochTime" : 1756975836
+}, {
+  "teamName" : "Ottawa Senators",
+  "year" : 1993,
+  "winsPercentage" : 0.167,
+  "epochTime" : 1756975837
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1993,
+  "winsPercentage" : 0.393,
+  "epochTime" : 1756975837
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "year" : 1993,
+  "winsPercentage" : 0.357,
+  "epochTime" : 1756975837
+}, {
+  "teamName" : "Winnipeg Jets",
+  "year" : 1993,
+  "winsPercentage" : 0.286,
+  "epochTime" : 1756975837
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "year" : 1994,
+  "winsPercentage" : 0.333,
+  "epochTime" : 1756975837
+}, {
+  "teamName" : "Dallas Stars",
+  "year" : 1994,
+  "winsPercentage" : 0.354,
+  "epochTime" : 1756975837
+} ]
